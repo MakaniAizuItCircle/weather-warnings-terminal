@@ -1,0 +1,46 @@
+# Node/TypeScript project ignores
+
+# Dependencies
+node_modules/
+
+# Build outputs
+/dist/
+/out/
+/build/
+
+# TypeScript
+*.tsbuildinfo
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Environment files
+.env
+.env.*
+
+# Test coverage
+coverage/
+
+# Caches
+.cache/
+.parcel-cache/
+.npm/
+
+# Temporary files
+.tmp/
+tmp/
+.temp/
+
+# OS / Editor artifacts
+.DS_Store
+.idea/
+.vscode/
+
+# Project-specific runtime state
+updated.txt
